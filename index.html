@@ -81,6 +81,7 @@ main .wrap{padding-block:26px 80px;display:grid;gap:34px}
 .tag.Reels{background:var(--p)}
 .tag.mo{background:var(--p-claro);color:var(--p-esc)}
 .tag.fx{background:#fff;color:var(--ink);border:1px solid var(--ink)}
+.tag.aj{background:#1f8a4c;color:#fff}
 .post h3{font:400 32px/1 var(--disp);text-transform:uppercase;margin:0;color:var(--ink);text-wrap:balance}
 .sub{font:italic 800 15px var(--serif);color:var(--p-esc);margin:-4px 0 0}
 .copy{white-space:pre-wrap;margin:0;color:var(--texto)}
@@ -255,6 +256,7 @@ textarea{width:100%;min-height:68px;border:1px solid var(--linha);border-radius:
     const info = el("div", "info");
     const meta = el("div", "meta");
     meta.appendChild(el("span", "tag " + p.tipo, p.tipo));
+    if (p.ajustado) meta.appendChild(el("span", "tag aj", "Ajustado"));
     if (p.motion) meta.appendChild(el("span", "tag mo", "Motion"));
     if (p.fixado) meta.appendChild(el("span", "tag fx", "Fixar no perfil"));
     meta.appendChild(el("span", "", p.mes.toUpperCase() + " · " + p.cod));
