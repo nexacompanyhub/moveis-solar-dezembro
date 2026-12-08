@@ -1,0 +1,418 @@
+[
+ {
+  "id": "V1",
+  "cod": "V1",
+  "mes": "dez",
+  "data": "2026-12-08",
+  "dia": "terça, 08/12",
+  "tipo": "Reels",
+  "titulo": "O Natal chegou",
+  "pilar": "Natal Iluminado",
+  "motion": false,
+  "midia": [
+   {
+    "t": "r",
+    "src": "m/0812_V1.mp4",
+    "poster": "m/0812_V1_capa.jpg"
+   }
+  ],
+  "copy": "O Natal Iluminado chegou na Móveis Só Lar! 🎄✨\nOfertas especiais para deixar a sua casa pronta para receber quem você ama.\nVenha conferir de perto.\n\n📍 Praça Frei Eugênio, 572 · Centro · Uberaba\n📲 WhatsApp (34) 9 9777-2677",
+  "hashtags": "#NatalIluminado #MoveisSoLar #Uberaba #MoveisUberaba #Natal2026",
+  "obs": "Vídeo final.",
+  "feed": "m/0812_V1_capa.jpg"
+ },
+ {
+  "id": "c1",
+  "cod": "C1",
+  "mes": "dez",
+  "data": "2026-12-09",
+  "dia": "quarta, 09/12",
+  "tipo": "Carrossel",
+  "titulo": "Quarto pronto pro Natal",
+  "pilar": "Natal Iluminado",
+  "motion": true,
+  "midia": [
+   {
+    "t": "v",
+    "src": "m/c1_motion.mp4",
+    "poster": "m/c1_01.jpg"
+   },
+   {
+    "t": "i",
+    "src": "m/c1_02.jpg"
+   },
+   {
+    "t": "i",
+    "src": "m/c1_03.jpg"
+   },
+   {
+    "t": "i",
+    "src": "m/c1_04.jpg"
+   },
+   {
+    "t": "i",
+    "src": "m/c1_05.jpg"
+   }
+  ],
+  "copy": "O Natal começa com uma boa noite de sono. 🎄✨\nNo Natal Iluminado da Só Lar, o seu quarto fica pronto para receber a família:\n🛏️ Conjunto Box King 193x203x32: 10x de R$ 269,00 (no cartão)\n🛏️ Box Casal Conjugado 138x188: de R$ 659,00 por 10x de R$ 59,00 (no cartão)\n🛏️ Colchão de Solteiro D20: de R$ 349,00 por R$ 299,00 à vista\n\n📍 Praça Frei Eugênio, 572 · Centro · Uberaba\n📲 WhatsApp (34) 9 9777-2677",
+  "hashtags": "#NatalIluminado #MoveisSoLar #Uberaba #MoveisUberaba #Natal2026",
+  "obs": "5 lâminas 4:5. A 1ª é em motion (vídeo curto, sem som); deslize para ver todas. Imagens meramente ilustrativas.",
+  "feed": "m/c1_01.jpg"
+ },
+ {
+  "id": "V2",
+  "cod": "V2",
+  "mes": "dez",
+  "data": "2026-12-10",
+  "dia": "quinta, 10/12",
+  "tipo": "Reels",
+  "titulo": "Sofá 3 e 2 lugares capitonê",
+  "pilar": "Natal Iluminado",
+  "motion": false,
+  "midia": [
+   {
+    "t": "r",
+    "src": "m/1012_V2.mp4",
+    "poster": "m/1012_V2_capa.jpg"
+   }
+  ],
+  "copy": "Sala nova para o Natal! 🛋️🎄\nSofá 3 e 2 lugares capitonê em suede: de R$ 3.690,00 por 10x de R$ 339,00 (no cartão).\n\n📍 Praça Frei Eugênio, 572 · Centro · Uberaba\n📲 WhatsApp (34) 9 9777-2677",
+  "hashtags": "#NatalIluminado #MoveisSoLar #Uberaba #MoveisUberaba #Natal2026",
+  "obs": "Prévia do Reels no formato aprovado (vinheta do Solarzinho no fim e a logo no canto). No vídeo final entram também o filtro e o retoque de pele do projeto no CapCut.",
+  "feed": "m/1012_V2_capa.jpg"
+ },
+ {
+  "id": "e1",
+  "cod": "E1",
+  "mes": "dez",
+  "data": "2026-12-12",
+  "dia": "sábado, 12/12",
+  "tipo": "Estático",
+  "titulo": "Mesa + 4 cadeiras",
+  "pilar": "Natal Iluminado",
+  "motion": true,
+  "midia": [
+   {
+    "t": "v",
+    "src": "m/e1_motion.mp4",
+    "poster": "m/e1_01.jpg"
+   }
+  ],
+  "copy": "Neste Natal, ninguém fica de fora da ceia. 🎄\nMesa 120x80 com 4 cadeiras estofadas por 10x de R$ 189,00 (no cartão).\nVenha ver de perto no Natal Iluminado da Só Lar.\n\n📍 Praça Frei Eugênio, 572 · Centro · Uberaba\n📲 WhatsApp (34) 9 9777-2677",
+  "hashtags": "#NatalIluminado #MoveisSoLar #Uberaba #MoveisUberaba #Natal2026",
+  "obs": "Post em motion (vídeo curto, sem som). O último quadro é a própria arte. Imagens meramente ilustrativas.",
+  "feed": "m/e1_01.jpg"
+ },
+ {
+  "id": "V3",
+  "cod": "V3",
+  "mes": "dez",
+  "data": "2026-12-15",
+  "dia": "terça, 15/12",
+  "tipo": "Reels",
+  "titulo": "Mesa 120x80 + 4 cadeiras",
+  "pilar": "Natal Iluminado",
+  "motion": false,
+  "midia": [
+   {
+    "t": "r",
+    "src": "m/1512_V3.mp4",
+    "poster": "m/1512_V3_capa.jpg"
+   }
+  ],
+  "copy": "A ceia de Natal pede uma mesa para a família toda. 🎄🍽️\nMesa 120x80 com 4 cadeiras estofadas por 10x de R$ 189,00 (no cartão).\n\n📍 Praça Frei Eugênio, 572 · Centro · Uberaba\n📲 WhatsApp (34) 9 9777-2677",
+  "hashtags": "#NatalIluminado #MoveisSoLar #Uberaba #MoveisUberaba #Natal2026",
+  "obs": "Prévia do Reels no formato aprovado (vinheta do Solarzinho no fim e a logo no canto). No vídeo final entram também o filtro e o retoque de pele do projeto no CapCut.",
+  "feed": "m/1512_V3_capa.jpg"
+ },
+ {
+  "id": "c2",
+  "cod": "C2",
+  "mes": "dez",
+  "data": "2026-12-16",
+  "dia": "quarta, 16/12",
+  "tipo": "Carrossel",
+  "titulo": "Sala pronta pro Natal",
+  "pilar": "Natal Iluminado",
+  "motion": true,
+  "midia": [
+   {
+    "t": "v",
+    "src": "m/c2_motion.mp4",
+    "poster": "m/c2_01.jpg"
+   },
+   {
+    "t": "i",
+    "src": "m/c2_02.jpg"
+   },
+   {
+    "t": "i",
+    "src": "m/c2_03.jpg"
+   },
+   {
+    "t": "i",
+    "src": "m/c2_04.jpg"
+   },
+   {
+    "t": "i",
+    "src": "m/c2_05.jpg"
+   }
+  ],
+  "copy": "A sala é onde a família se encontra no Natal. 🛋️🎄\n• Sofá retrátil e reclinável 290 cm: 10x de R$ 469,00 (no cartão)\n• Sofá retrátil e reclinável 230 cm: 10x de R$ 229,00 (no cartão)\n• Sofá 3 e 2 lugares capitonê em suede: de R$ 3.690,00 por 10x de R$ 339,00 (no cartão)\n\n📍 Praça Frei Eugênio, 572 · Centro · Uberaba\n📲 WhatsApp (34) 9 9777-2677",
+  "hashtags": "#NatalIluminado #MoveisSoLar #Uberaba #MoveisUberaba #Natal2026",
+  "obs": "5 lâminas 4:5. A 1ª é em motion (vídeo curto, sem som); deslize para ver todas. O sofá capitonê aparece com foto real da loja. Imagens meramente ilustrativas.",
+  "feed": "m/c2_01.jpg"
+ },
+ {
+  "id": "V4",
+  "cod": "V4",
+  "mes": "dez",
+  "data": "2026-12-17",
+  "dia": "quinta, 17/12",
+  "tipo": "Reels",
+  "titulo": "Colchão Americanflex + Box King",
+  "pilar": "Natal Iluminado",
+  "motion": false,
+  "midia": [
+   {
+    "t": "r",
+    "src": "m/1712_V4.mp4",
+    "poster": "m/1712_V4_capa.jpg"
+   }
+  ],
+  "copy": "Noites de sono de presente neste Natal. 😴🎁\n🛏️ Colchão casal Americanflex 138x188x30, molas ensacadas: de R$ 1.690,00 por 10x de R$ 149,00 (no cartão)\n🛏️ Conjunto Box King 193x203x32: 10x de R$ 269,00 (no cartão)\n\n📍 Praça Frei Eugênio, 572 · Centro · Uberaba\n📲 WhatsApp (34) 9 9777-2677",
+  "hashtags": "#NatalIluminado #MoveisSoLar #Uberaba #MoveisUberaba #Natal2026",
+  "obs": "Prévia do Reels no formato aprovado (vinheta do Solarzinho no fim e a logo no canto). No vídeo final entram também o filtro e o retoque de pele do projeto no CapCut.",
+  "feed": "m/1712_V4_capa.jpg"
+ },
+ {
+  "id": "e2",
+  "cod": "E2",
+  "mes": "dez",
+  "data": "2026-12-19",
+  "dia": "sábado, 19/12",
+  "tipo": "Estático",
+  "titulo": "Guarda-roupa Evidence 230",
+  "pilar": "Natal Iluminado",
+  "motion": true,
+  "midia": [
+   {
+    "t": "v",
+    "src": "m/e2_motion.mp4",
+    "poster": "m/e2_01.jpg"
+   }
+  ],
+  "copy": "Tudo no lugar para as festas! ✨\nGuarda-roupa Evidence 230, 6 portas e 2 gavetas: de R$ 2.299,00 por 10x de R$ 199,00 (no cartão).\nEntrega e montagem grátis em Uberaba.\n\n📍 Praça Frei Eugênio, 572 · Centro · Uberaba\n📲 WhatsApp (34) 9 9777-2677",
+  "hashtags": "#NatalIluminado #MoveisSoLar #Uberaba #MoveisUberaba #Natal2026",
+  "obs": "Post em motion (vídeo curto, sem som). O último quadro é a própria arte. Imagens meramente ilustrativas.",
+  "feed": "m/e2_01.jpg"
+ },
+ {
+  "id": "V5",
+  "cod": "V5",
+  "mes": "dez",
+  "data": "2026-12-21",
+  "dia": "segunda, 21/12",
+  "tipo": "Reels",
+  "titulo": "Guarda-roupa Evidence 230",
+  "pilar": "Natal Iluminado",
+  "motion": false,
+  "midia": [
+   {
+    "t": "r",
+    "src": "m/2112_V5.mp4",
+    "poster": "m/2112_V5_capa.jpg"
+   }
+  ],
+  "copy": "Quarto organizado para começar 2027! ✨\nGuarda-roupa Evidence 230 com 6 portas e 2 gavetas: de R$ 2.299,00 por 10x de R$ 199,00 (no cartão).\nEntrega e montagem grátis em Uberaba, e os pés são cortesia da loja.\n\n📍 Praça Frei Eugênio, 572 · Centro · Uberaba\n📲 WhatsApp (34) 9 9777-2677",
+  "hashtags": "#NatalIluminado #MoveisSoLar #Uberaba #MoveisUberaba #Natal2026",
+  "obs": "Prévia do Reels no formato aprovado (vinheta do Solarzinho no fim e a logo no canto). No vídeo final entram também o filtro e o retoque de pele do projeto no CapCut.",
+  "feed": "m/2112_V5_capa.jpg"
+ },
+ {
+  "id": "c3",
+  "cod": "C3",
+  "mes": "dez",
+  "data": "2026-12-23",
+  "dia": "quarta, 23/12",
+  "tipo": "Carrossel",
+  "titulo": "Presente pra casa toda",
+  "pilar": "Natal Iluminado",
+  "motion": true,
+  "midia": [
+   {
+    "t": "v",
+    "src": "m/c3_motion.mp4",
+    "poster": "m/c3_01.jpg"
+   },
+   {
+    "t": "i",
+    "src": "m/c3_02.jpg"
+   },
+   {
+    "t": "i",
+    "src": "m/c3_03.jpg"
+   },
+   {
+    "t": "i",
+    "src": "m/c3_04.jpg"
+   },
+   {
+    "t": "i",
+    "src": "m/c3_05.jpg"
+   }
+  ],
+  "copy": "Neste Natal, dê um presente para a casa toda. 🎁🏠\n• Guarda-roupa Evidence 230: de R$ 2.299,00 por 10x de R$ 199,00 (no cartão)\n• Colchão casal Americanflex 138x188x30: de R$ 1.690,00 por 10x de R$ 149,00 (no cartão)\n• Mesa 120x80 + 4 cadeiras estofadas: 10x de R$ 189,00 (no cartão)\n\n📍 Praça Frei Eugênio, 572 · Centro · Uberaba\n📲 WhatsApp (34) 9 9777-2677",
+  "hashtags": "#NatalIluminado #MoveisSoLar #Uberaba #MoveisUberaba #Natal2026",
+  "obs": "5 lâminas 4:5. A 1ª é em motion (vídeo curto, sem som); deslize para ver todas. Imagens meramente ilustrativas.",
+  "feed": "m/c3_01.jpg"
+ },
+ {
+  "id": "V8",
+  "cod": "V8",
+  "mes": "dez",
+  "data": "2026-12-24",
+  "dia": "quinta, 24/12",
+  "tipo": "Reels",
+  "titulo": "Mensagem de Natal",
+  "pilar": "Natal Iluminado",
+  "motion": false,
+  "midia": [
+   {
+    "t": "r",
+    "src": "m/2412_V8.mp4",
+    "poster": "m/2412_V8_capa.jpg"
+   }
+  ],
+  "copy": "Feliz Natal! 🎄❤️\nA família Móveis Só Lar agradece a sua confiança neste ano e deseja um Natal cheio de união, paz e casa cheia.\n\n📍 Praça Frei Eugênio, 572 · Centro · Uberaba\n📲 WhatsApp (34) 9 9777-2677",
+  "hashtags": "#NatalIluminado #MoveisSoLar #Uberaba #MoveisUberaba #Natal2026",
+  "obs": "Prévia do Reels no formato aprovado (vinheta do Solarzinho no fim e a logo no canto). No vídeo final entram também o filtro e o retoque de pele do projeto no CapCut.",
+  "feed": "m/2412_V8_capa.jpg"
+ },
+ {
+  "id": "e3",
+  "cod": "E3",
+  "mes": "dez",
+  "data": "2026-12-26",
+  "dia": "sábado, 26/12",
+  "tipo": "Estático",
+  "titulo": "Sofá retrátil 230",
+  "pilar": "Natal Iluminado",
+  "motion": true,
+  "midia": [
+   {
+    "t": "v",
+    "src": "m/e3_motion.mp4",
+    "poster": "m/e3_01.jpg"
+   }
+  ],
+  "copy": "Conforto para as festas de fim de ano. 🛋️\nSofá retrátil e reclinável 230 cm por 10x de R$ 229,00 (no cartão).\n\n📍 Praça Frei Eugênio, 572 · Centro · Uberaba\n📲 WhatsApp (34) 9 9777-2677",
+  "hashtags": "#NatalIluminado #MoveisSoLar #Uberaba #MoveisUberaba #Natal2026",
+  "obs": "Post em motion (vídeo curto, sem som). O último quadro é a própria arte. Imagens meramente ilustrativas.",
+  "feed": "m/e3_01.jpg"
+ },
+ {
+  "id": "e4",
+  "cod": "E4",
+  "mes": "dez",
+  "data": "2026-12-28",
+  "dia": "segunda, 28/12",
+  "tipo": "Estático",
+  "titulo": "Box casal conjugado",
+  "pilar": "Natal Iluminado",
+  "motion": true,
+  "midia": [
+   {
+    "t": "v",
+    "src": "m/e4_motion.mp4",
+    "poster": "m/e4_01.jpg"
+   }
+  ],
+  "copy": "Preço de Natal Iluminado! 🎄\nBox casal conjugado 138x188: de R$ 659,00 por 10x de R$ 59,00 (no cartão).\n\n📍 Praça Frei Eugênio, 572 · Centro · Uberaba\n📲 WhatsApp (34) 9 9777-2677",
+  "hashtags": "#NatalIluminado #MoveisSoLar #Uberaba #MoveisUberaba #Natal2026",
+  "obs": "Post em motion (vídeo curto, sem som). O último quadro é a própria arte. Imagens meramente ilustrativas.",
+  "feed": "m/e4_01.jpg"
+ },
+ {
+  "id": "V6",
+  "cod": "V6",
+  "mes": "dez",
+  "data": "2026-12-29",
+  "dia": "terça, 29/12",
+  "tipo": "Reels",
+  "titulo": "Sofás retráteis e reclináveis",
+  "pilar": "Natal Iluminado",
+  "motion": false,
+  "midia": [
+   {
+    "t": "r",
+    "src": "m/2912_V6.mp4",
+    "poster": "m/2912_V6_capa.jpg"
+   }
+  ],
+  "copy": "Conforto para as festas de fim de ano! 🛋️✨\n• Sofá retrátil e reclinável 290 cm: 10x de R$ 469,00 (no cartão)\n• Sofá retrátil e reclinável 230 cm: 10x de R$ 229,00 (no cartão)\n\n📍 Praça Frei Eugênio, 572 · Centro · Uberaba\n📲 WhatsApp (34) 9 9777-2677",
+  "hashtags": "#NatalIluminado #MoveisSoLar #Uberaba #MoveisUberaba #Natal2026",
+  "obs": "Prévia do Reels no formato aprovado (vinheta do Solarzinho no fim e a logo no canto). No vídeo final entram também o filtro e o retoque de pele do projeto no CapCut.",
+  "feed": "m/2912_V6_capa.jpg"
+ },
+ {
+  "id": "c4",
+  "cod": "C4",
+  "mes": "dez",
+  "data": "2026-12-30",
+  "dia": "quarta, 30/12",
+  "tipo": "Carrossel",
+  "titulo": "Ano novo, casa nova",
+  "pilar": "Natal Iluminado",
+  "motion": true,
+  "midia": [
+   {
+    "t": "v",
+    "src": "m/c4_motion.mp4",
+    "poster": "m/c4_01.jpg"
+   },
+   {
+    "t": "i",
+    "src": "m/c4_02.jpg"
+   },
+   {
+    "t": "i",
+    "src": "m/c4_03.jpg"
+   },
+   {
+    "t": "i",
+    "src": "m/c4_04.jpg"
+   },
+   {
+    "t": "i",
+    "src": "m/c4_05.jpg"
+   }
+  ],
+  "copy": "2027 vem aí: que tal começar com a casa nova? 🎆\n• Sofá retrátil e reclinável 290 cm: 10x de R$ 469,00 (no cartão)\n• Conjunto Box King 193x203x32: 10x de R$ 269,00 (no cartão)\n• Colchão de solteiro D20: de R$ 349,00 por R$ 299,00 à vista\n\n📍 Praça Frei Eugênio, 572 · Centro · Uberaba\n📲 WhatsApp (34) 9 9777-2677",
+  "hashtags": "#NatalIluminado #MoveisSoLar #Uberaba #MoveisUberaba #Natal2026",
+  "obs": "5 lâminas 4:5. A 1ª é em motion (vídeo curto, sem som); deslize para ver todas. Imagens meramente ilustrativas.",
+  "feed": "m/c4_01.jpg"
+ },
+ {
+  "id": "V7",
+  "cod": "V7",
+  "mes": "dez",
+  "data": "2026-12-31",
+  "dia": "quinta, 31/12",
+  "tipo": "Reels",
+  "titulo": "Colchão solteiro + Box casal",
+  "pilar": "Natal Iluminado",
+  "motion": false,
+  "midia": [
+   {
+    "t": "r",
+    "src": "m/3112_V7.mp4",
+    "poster": "m/3112_V7_capa.jpg"
+   }
+  ],
+  "copy": "Feche o ano com a casa nova! 🎆\n🛏️ Colchão de solteiro D20: de R$ 349,00 por R$ 299,00 à vista\n🛏️ Box casal conjugado 138x188: de R$ 659,00 por 10x de R$ 59,00 (no cartão)\n\n📍 Praça Frei Eugênio, 572 · Centro · Uberaba\n📲 WhatsApp (34) 9 9777-2677",
+  "hashtags": "#NatalIluminado #MoveisSoLar #Uberaba #MoveisUberaba #Natal2026",
+  "obs": "Prévia do Reels no formato aprovado (vinheta do Solarzinho no fim e a logo no canto). No vídeo final entram também o filtro e o retoque de pele do projeto no CapCut.",
+  "feed": "m/3112_V7_capa.jpg"
+ }
+]
